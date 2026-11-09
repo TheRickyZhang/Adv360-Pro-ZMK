@@ -512,7 +512,7 @@
         };
 
         rightalt_talk {
-            bindings = <&mo 4>;
+            bindings = <&kp RIGHT_ALT>;
             key-positions = <48 49>;
         };
     };
