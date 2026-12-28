@@ -510,11 +510,6 @@
             bindings = <&kp F5>;
             key-positions = <18 16>;
         };
-
-        rightalt_talk {
-            bindings = <&kp RIGHT_ALT>;
-            key-positions = <48 49>;
-        };
     };
 
     keymap {
